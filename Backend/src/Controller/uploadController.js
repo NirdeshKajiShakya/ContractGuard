@@ -11,7 +11,7 @@ const __dirname = path.dirname(__filename);
 async function analyzeWithAI(contractText) {
     return new Promise((resolve, reject) => {
 
-      const pythonScript = path.join(__dirname, '../../../Ai/analyzer.py');
+      const pythonScript = path.join(__dirname, '../../../ai/analyzer.py');
       
    
       const python = spawn('python', [pythonScript]);
