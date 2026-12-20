@@ -14,7 +14,7 @@ if not API_KEY:
     raise ValueError("OPENROUTER_API_KEY not found. Please create a .env file and add your key.")
 
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
-MODEL = "meta-llama/llama-3.3-70b-instruct: free"
+MODEL = "meta-llama/llama-3.3-70b-instruct:free"
 
 # --- Prompt Engineering ---
 HUMANIZER_PROMPT_TEMPLATE = """
